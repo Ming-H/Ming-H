@@ -1,27 +1,30 @@
 # Hi, I'm HM 👋
 
-### 👨‍💻 Independent Developer | Solopreneur | AI Builder
-I'm a former algorithm engineer who believes in efficient coding and shipping products that create value.
+**Building AI tools that people actually use.**
+
+Former algorithm engineer (9y), now focused on **Claude Code Skills** — turning AI from a chatbot into a reliable workflow engine. I write production-grade skills for finance, content, and productivity.
 
 ---
 
-### 🛠️ Technical Arsenal
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+### 🔭 What I'm building
+
+- **Investment Skill Suite** — an 8-skill Claude Code family covering the full A-share research pipeline: earnings screening → tenbagger judgment → daily review → financial statement reading
+- **AI Content Factory** — local voice cloning (Qwen3-TTS) + video generation (HyperFrames), producing narrated videos from a single sentence
+- **Open Source** — everything I build ships as MIT/Apache-licensed skills that anyone can install and use
 
 ---
 
-### 📊 At a Glance
-![Repos](https://img.shields.io/badge/public_repos-81-blue?style=flat-square)
-![Followers](https://img.shields.io/badge/followers-30-green?style=flat-square)
-![Years](https://img.shields.io/badge/on_GitHub-9_years-orange?style=flat-square)
-![Claude Code](https://img.shields.io/badge/Claude_Code-Skill_Developer-purple?style=flat-square)
+### 🛠️ I work with
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Claude](https://img.shields.io/badge/-Claude_Code-7C3AED?style=flat-square&logo=anthropic&logoColor=white)
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square)
+![GSAP](https://img.shields.io/badge/-GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white)
 
 ---
 
-### 🌐 Connect with me
-- **Twitter**: [@MingFire520](https://twitter.com/MingFire520)
-- **Email**: [1518246548@qq.com](mailto:1518246548@qq.com)
+### 📫 Reach me
+
+[![Twitter](https://img.shields.io/badge/-@MingFire520-1DA1F2?style=flat-square&logo=x&logoColor=white)](https://twitter.com/MingFire520)
+[![Email](https://img.shields.io/badge/-QQ_Mail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:1518246548@qq.com)
