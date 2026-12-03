@@ -16,32 +16,34 @@ I'm a former algorithm engineer dedicated to building **DevFox AI**. I believe i
 
 ### 🚀 Featured Projects
 
+<!-- FEATURED_START -->
 <table>
   <tr>
     <td width="50%">
-      <h3>🎙️ jingshui</h3>
-      <p>Investment methodology engine distilled from a professional investor's 298 public posts. 40% revenue gate → 6-factor checklist → exit signals.</p>
-      <p><img src="https://img.shields.io/badge/stars-17-blue" /> <img src="https://img.shields.io/badge/skill-Claude_Code-purple" /></p>
+      <h3>📈 <a href="https://github.com/Ming-H/jingshui">jingshui</a></h3>
+      <p>📈 Claude Code Skill — 投资理财指导，体系化提炼职业投资人静水2008</p>
+      <p><img src="https://img.shields.io/badge/★_18-yellow" /> <img src="https://img.shields.io/badge/forks-4-blue" /> <img src="https://img.shields.io/badge/Python-3776AB" /></p>
     </td>
-    <td width="50%">
-      <h3>📊 growth-pilot-agent</h3>
-      <p>Multi-agent growth analysis system. LangGraph orchestration + LightGBM + causal inference + integer programming. 608 unit tests in CI.</p>
-      <p><img src="https://img.shields.io/badge/agents-6_types-green" /> <img src="https://img.shields.io/badge/tests-608_passing-brightgreen" /></p>
+      <td width="50%">
+      <h3>📄 <a href="https://github.com/Ming-H/cninfo-disclosure">cninfo-disclosure</a></h3>
+      <p>📄 Claude Code Skill - 从巨潮资讯网下载 A 股上市公司定期报告 PD</p>
+      <p><img src="https://img.shields.io/badge/★_4-yellow" /> <img src="https://img.shields.io/badge/forks-2-blue" /> <img src="https://img.shields.io/badge/Python-3776AB" /></p>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3>📖 judou</h3>
-      <p>AI-powered financial report companion reader. Closed-world RAG with evidence-backed answers, page-level citations, and 84-question ground truth eval.</p>
-      <p><img src="https://img.shields.io/badge/RAG-evidence_based-teal" /> <img src="https://img.shields.io/badge/eval-84_questions-orange" /></p>
+      <td width="50%">
+      <h3>💡 <a href="https://github.com/Ming-H/lynch">lynch</a></h3>
+      <p>彼得·林奇《成功投资》选股 Claude Code Skill：十倍股/六分类/13特征/</p>
+      <p><img src="https://img.shields.io/badge/★_1-yellow" /> <img src="https://img.shields.io/badge/Python-3776AB" /></p>
     </td>
-    <td width="50%">
-      <h3>🍄 dingmogu</h3>
-      <p>Single-file pixel platformer game. 44KB, zero dependencies, zero assets. Open and play.</p>
-      <p><img src="https://img.shields.io/badge/size-44KB-black" /> <img src="https://img.shields.io/badge/dep-0-red" /></p>
+      <td width="50%">
+      <h3>🎯 <a href="https://github.com/Ming-H/can-slim">can-slim</a></h3>
+      <p>笑傲股市 CAN SLIM 选股 Claude Code skill — 七要素方法论 +</p>
+      <p><img src="https://img.shields.io/badge/★_1-yellow" /> <img src="https://img.shields.io/badge/Python-3776AB" /></p>
     </td>
   </tr>
 </table>
+<!-- FEATURED_END -->
 
 ---
 
