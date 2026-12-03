@@ -1,4 +1,4 @@
-# Hi, I'm Ming Hao (Ming-H) 👋
+# Hi, I'm HM 👋
 
 ### 👨‍💻 Independent Developer | Solopreneur | AI Builder
 I'm a former algorithm engineer dedicated to building **DevFox AI**. I believe in efficient coding and shipping products that create value.
@@ -16,13 +16,11 @@ I'm a former algorithm engineer dedicated to building **DevFox AI**. I believe i
 
 ### 📊 GitHub Activity
 
-![Ming-H Stats](https://denvercoder1-github-readme-stats.vercel.app/api?username=Ming-H&show_icons=true&theme=tokyonight)
+![Stats](https://denvercoder1-github-readme-stats.vercel.app/api?username=Ming-H&show_icons=true&theme=tokyonight)
 
 ![Top Langs](https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=Ming-H&layout=compact&theme=tokyonight)
 
 ---
 
 ### 🌐 Connect with me
-- **Twitter**: [@MingFire520](https://twitter.com/MingFire520)
 - **Website**: [devfoxai.cn](https://www.devfoxai.cn/)
-- **Email**: [1518246548@qq.com](mailto:1518246548@qq.com)
