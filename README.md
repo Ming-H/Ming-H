@@ -14,36 +14,11 @@ I'm a former algorithm engineer who believes in efficient coding and shipping pr
 
 ---
 
-### 🚀 Featured Projects
-
-<!-- FEATURED_START -->
-<table>
-  <tr>
-    <td width="50%">
-      <h3>📈 <a href="https://github.com/Ming-H/jingshui">jingshui</a></h3>
-      <p>📈 Claude Code Skill — 投资理财指导，体系化提炼职业投资人静水2008</p>
-      <p><img src="https://img.shields.io/badge/★_18-yellow" /> <img src="https://img.shields.io/badge/forks-4-blue" /> <img src="https://img.shields.io/badge/Python-3776AB" /></p>
-    </td>
-      <td width="50%">
-      <h3>📄 <a href="https://github.com/Ming-H/cninfo-disclosure">cninfo-disclosure</a></h3>
-      <p>📄 Claude Code Skill - 从巨潮资讯网下载 A 股上市公司定期报告 PD</p>
-      <p><img src="https://img.shields.io/badge/★_4-yellow" /> <img src="https://img.shields.io/badge/forks-2-blue" /> <img src="https://img.shields.io/badge/Python-3776AB" /></p>
-    </td>
-  </tr>
-  <tr>
-      <td width="50%">
-      <h3>💡 <a href="https://github.com/Ming-H/lynch">lynch</a></h3>
-      <p>彼得·林奇《成功投资》选股 Claude Code Skill：十倍股/六分类/13特征/</p>
-      <p><img src="https://img.shields.io/badge/★_1-yellow" /> <img src="https://img.shields.io/badge/Python-3776AB" /></p>
-    </td>
-      <td width="50%">
-      <h3>🎯 <a href="https://github.com/Ming-H/can-slim">can-slim</a></h3>
-      <p>笑傲股市 CAN SLIM 选股 Claude Code skill — 七要素方法论 +</p>
-      <p><img src="https://img.shields.io/badge/★_1-yellow" /> <img src="https://img.shields.io/badge/Python-3776AB" /></p>
-    </td>
-  </tr>
-</table>
-<!-- FEATURED_END -->
+### 📊 At a Glance
+![Repos](https://img.shields.io/badge/public_repos-81-blue?style=flat-square)
+![Followers](https://img.shields.io/badge/followers-30-green?style=flat-square)
+![Years](https://img.shields.io/badge/on_GitHub-9_years-orange?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude_Code-Skill_Developer-purple?style=flat-square)
 
 ---
 
