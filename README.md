@@ -1,26 +1,29 @@
 # Hi, I'm HM 👋
 
-**Building AI tools that people actually use.**
+**Ex-growth algorithm engineer (9y) → building AI tools people actually use.**
 
-Former algorithm engineer (9y), now focused on **Claude Code Skills** — turning AI from a chatbot into a reliable workflow engine. I write production-grade skills for finance, content, and productivity.
+I turn LLMs from chatbots into reliable workflow engines — financial AI products, Claude Code Skills, and local-first content tooling. Everything ships open source (MIT/Apache).
 
 ---
 
-### 🔭 What I'm building
+### 🧰 Things I've built
 
-- **Investment Skill Suite** — an 8-skill Claude Code family covering the full A-share research pipeline: earnings screening → tenbagger judgment → daily review → financial statement reading
+One line each — click through for the full story:
+
+- 📖 **[judou](https://github.com/Ming-H/judou)** — 句读 · 开源 AI 财报伴读器 + 标的编年史：给财报断句，给标的编年，把 `2,345,678,901.23 元` 读成 **23.46 亿**
+- 🔒 **[tally](https://github.com/Ming-H/tally)** — 封闭世界财报事实 Agent：「答案与原文对上刻痕，才允许出门」—— LLM 组织语言，确定性闸门拥有事实
+- 📕 **[hands-on-agent-rag](https://github.com/Ming-H/hands-on-agent-rag)** — 《动手学 Agent RAG》：14 章 · 16 个破坏性实验 · 40 道真值题，不是又一本「分块 → 向量库 → 生成」的入门
+- 📈 **[growth-playbook](https://github.com/Ming-H/growth-playbook)** — 十库归一的增长分析方法论：因果推断、实验平台、营销归因等十域，人可读，AI 可用
+- 🏋️ **[growth-gym](https://github.com/Ming-H/growth-gym)** — 给补贴策略上秤的 Agent 道场：uplift 建模 + 整数规划 + 真值仿真环境，策略对战基线、自动出榜
+- 💰 **[jingshui](https://github.com/Ming-H/jingshui)** — 体系化提炼职业投资人静水2008 投资方法论的 Claude Code Skill（invest 八技能族之一，目前星标最高）
+- 🎙️ **[voice-studio](https://github.com/Ming-H/voice-studio)** — Mac 全离线零成本声音克隆：30 秒录音 → 任意文字成语音，配 HyperFrames 出配音视频
+
+---
+
+### 🔭 Currently
+
+- **Investment Skill Suite** — an 8-skill Claude Code family covering the A-share research pipeline: earnings screening → tenbagger judgment → daily review → statement reading
 - **AI Content Factory** — local voice cloning (Qwen3-TTS) + video generation (HyperFrames), producing narrated videos from a single sentence
-- **Open Source** — everything I build ships as MIT/Apache-licensed skills that anyone can install and use
-
----
-
-### 🛠️ I work with
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude_Code-7C3AED?style=flat-square&logo=anthropic&logoColor=white)
-![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square)
-![GSAP](https://img.shields.io/badge/-GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white)
 
 ---
 
