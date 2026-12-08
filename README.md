@@ -1,6 +1,6 @@
 # Hi, I'm HM 👋
 
-**Ex-growth algorithm engineer (9y) → building AI tools people actually use.**
+**Ex-growth algorithm engineer → building AI tools people actually use.**
 
 I turn LLMs from chatbots into reliable workflow engines — financial AI products, Claude Code Skills, and local-first content tooling. Everything ships open source (MIT/Apache).
 
